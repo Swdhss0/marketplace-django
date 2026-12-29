@@ -73,15 +73,7 @@ docker compose exec backend python manage.py createsuperuser
 | 有効期限 | 未来の日付 |
 | CVC | 任意の3桁 |
 
-## よく使うコマンド
-
-| 操作 | コマンド |
-|---|---|
-| 停止 | `docker compose down` |
-| ログ確認 | `docker compose logs -f backend stripe-cli` |
-| backendの変更を反映 | `docker compose up -d --build backend` の後に `docker compose restart nginx` |
-| frontendの変更を反映 | `docker compose up -d --build frontend` の後に `docker compose restart nginx` |
-| `.env`の変更を反映 | `docker compose up -d --force-recreate backend stripe-cli` の後に `docker compose restart nginx` |
+ backend stripe-cli` の後に `docker compose restart nginx` |
 | DBとアップロードを削除 | `docker compose down -v` |
 
 
